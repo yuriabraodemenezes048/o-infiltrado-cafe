@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Troque o domínio abaixo pelo domínio real antes de publicar em definitivo.
+Sitemap: https://SEU-DOMINIO-AQUI.com.br/sitemap.xml
